@@ -5,6 +5,7 @@
 4. If necessary, modify the `Git Commit Ref` text input. The branch name you input here determines the branch that will be zipped.
 5. There's an option: "Is this a production build?". If selected, it will regenerate the translation string. This isn't required for test zips. While it doesn't cause any harm, it adds about 20 seconds to the zip generation process.
 
+The build will take about 4 minutes. Once complete, click on the `Summary` for the build. The zip will appear under the `Artifacts` section.
 
 ### Locally
 `composer pup zip {branch_name}`
