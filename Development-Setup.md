@@ -9,7 +9,7 @@ To start developing for Kadence Blocks:
 1. Navigate in to the repository folder
 1. Run `composer install`
 1. Run `npm install`
-1. Run `npm run start`
+1. Run `npm run start` (js and style files will now be watched / updated on edits)
 1. Make sure the plugin is activated from your site's wp admin dashboard.
 
 Pointers:
