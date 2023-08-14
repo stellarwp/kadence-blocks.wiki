@@ -16,6 +16,6 @@ Pointers:
 * Blocks
   * Gutenberg registration, edit and save files are found in `src/blocks`
   * Frontend files are found in `includes/blocks`
+  * `@kadence` package files can be found in `src/packages`. Caution! These can be in submodules.
 * Misc styles and scripts are found in `src/assets`
-* `@kadence` package files can be found in `src/packages`
  
