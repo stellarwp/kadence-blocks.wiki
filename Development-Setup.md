@@ -5,7 +5,7 @@ Prerequistes:
 1. (optional) phpcs running the [WordPress Coding Standards](https://github.com/WordPress/WordPress-Coding-Standards)
 
 To start developing for Kadence Blocks:
-1. Clone this repository into your site's wp-content/plugin directory
+1. Clone this repository into your site's wp-content/plugins directory
 1. Navigate in to the repository folder
 1. Run `composer install`
 1. Run `npm install`
