@@ -1,7 +1,7 @@
 ## Linting (ESLint)
 Some rules are ignored for the time being. 
  
-`npm run lint-js ./src/blocks/countup/edit.js`
+`npm run lint:js ./src/blocks/countup/edit.js`
 
 
 ## Formatting (Prettier)
