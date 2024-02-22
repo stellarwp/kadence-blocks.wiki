@@ -1,7 +1,7 @@
 ## Linting (ESLint)
 Some rules are ignored for the time being. 
  
-`npm run lint:js ./src/blocks/countup/edit.js`
+`npm run lint-js ./`
 
 
 ## Formatting (Prettier)
@@ -15,8 +15,8 @@ Example to format a file
 ## PHP CS
 Example to run PHP CS on a file
  
-`vendor/bin/phpcs -d memory_limit=1G -ps ./includes/advanced-form/advanced-form-duplicate.php --standard=WordPress`
+`./vendor/bin/phpcs -d memory_limit=1G -ps ./includes/advanced-form/advanced-form-duplicate.php --standard=WordPress`
 
 To auto apply fixes, run 
   
-`vendor/bin/phpcbf -d memory_limit=1G -ps ./includes/advanced-form/advanced-form-duplicate.php --standard=WordPress`
+`./vendor/bin/phpcbf -d memory_limit=1G -ps ./includes/advanced-form/advanced-form-duplicate.php --standard=WordPress`
