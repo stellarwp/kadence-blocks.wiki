@@ -28,8 +28,8 @@ Example to format a file
 ## PHP CS
 Example to run PHP CS on a file
  
-`./vendor/bin/phpcs -d memory_limit=1G -ps ./includes/advanced-form/advanced-form-duplicate.php --standard=WordPress`
+`./vendor/bin/phpcs  -d memory_limit=2048M -p --runtime-set testVersion 7.4 --ignore=./vendor,./node_modules,./dist,./src/packages/icons/,./includes/assets/ --extensions=php --standard=./phpcs.xml ./`
 
 To auto apply fixes, run 
   
-`./vendor/bin/phpcbf -d memory_limit=1G -ps ./includes/advanced-form/advanced-form-duplicate.php --standard=WordPress`
+`./vendor/bin/phpcbf  -d memory_limit=2048M -p --runtime-set testVersion 7.4 --ignore=./vendor,./node_modules,./dist,./src/packages/icons/,./includes/assets/ --extensions=php --standard=./phpcs.xml ./`
